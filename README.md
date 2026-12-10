@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About
 
-Hi, I'm **Muhammad Faizan Asim** — a 4th semester B.S. Software Engineering student and aspiring AI Engineer. These are desktop applications I built while learning Python and GUI development with Tkinter. Each app solves a real problem or serves a genuine purpose — not just exercise code.
+Hi, I'm **Muhammad Faizan Asim** — a B.S. Software Engineering student (class of 2028) at Abasyn University, building agentic AI systems and ML products. These are desktop applications I built while learning Python and GUI development with Tkinter. Each app solves a real problem or serves a genuine purpose — not just exercise code.
 
 > *Built with Python + Tkinter. Assisted by AI tools during development — I understand, can read, modify, and extend every line of code in this repo.*
 
@@ -95,13 +95,15 @@ Each app here was built with a purpose:
 Python Basics → OOP → Tkinter GUI → DSA → Mathematics for ML → AI Engineering
 ```
 
-These desktop apps represent an important chapter in my learning journey — building real, working tools while mastering Python fundamentals. The next chapter is AI and machine learning.
+These desktop apps represent an important chapter in my learning journey — building real, working tools while mastering Python fundamentals. That foundation now powers my work on AI agents, automation, and ML products.
 
 ---
 
 ## 📬 Connect With Me
 
 - **GitHub:** [muhammadfaizanasim22865](https://github.com/muhammadfaizanasim22865)
+- **LinkedIn:** https://www.linkedin.com/in/muhammadfaizanasim
+- **Portfolio:** https://muhammadfaizanasim.qzz.io
 
 ---
 
